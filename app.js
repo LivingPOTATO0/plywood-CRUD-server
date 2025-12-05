@@ -93,8 +93,9 @@ app.delete('/plywoods/:id', (req, res) => {
     );
 });
 
-// Start server
-const PORT = 3000;
-app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${3000}`);
+const SERVERPORT = process.env.SERVER_PORT || 3000;
+
+app.listen(SERVERPORT, () => {
+    console.log(`Server running on http://localhost:${SERVERPORT}`);
 });
+
